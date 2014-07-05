@@ -1,5 +1,8 @@
 ![Lucifer](http://www.catecismo.com.ar/sermonesdurante2/10_91B/10_91C_clip_image004.jpg)
 
+**Jurek Kuklinski**, **Manuel Orellana**.
+
+
 La base fundamental de trabajo se remite inicialmente a los Impresionistas los cuales realizan bosquejos incompletos y captan la fracción de la luz en diferentes tiempos, lo que equivale a un pixel, la imagen escindida de la imagen computarizada. El píxel (del inglés picture element) es el elemento más pequeño que forma la imagen, se puede comparar con las teselas, con esas pequeñas piedras de colores, que conforman la imagen de un mosaico en la antigua Grecia o Roma. Las imágenes rasterizadas son las que se componen de finos puntos llamados pixeles o mapas de bits que se generan a través de un dispositivo digital, como una cámara. El punto del sonido en el fonógrafo, el mensaje del telégrafo o la letra braille son derivados de la fracción.El virus informático o biológico guarda una relación como elemento de un mundo fractal es un elemento en sí que genera contradicciones, uno actúa sobre la estructura logarítmica en la palabra y el otro en el cuerpo, los dos están constituidos por información común como el logaritmo y son enfermedad.
 
 
