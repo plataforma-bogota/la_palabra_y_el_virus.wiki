@@ -1,0 +1,1 @@
+[Galería fotográfica del proceso de elaboracón de la obra - proyecto.](https://photos.app.goo.gl/GoLu8VPkMnuMixre8)
